@@ -67,12 +67,6 @@ Projects I've built, with the team at [Aliph Studio](https://aliph.studio) and f
 
 ## GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/heatmap-midnight.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/heatmap-daylight.svg" />
-  <img src="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/heatmap-midnight.svg" width="100%" alt="Contribution calendar" />
-</picture>
-
 <a href="https://wakatime.com/@b912cf44-c8dd-4833-a3f1-ab3dd9d060f0"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/wakatime-midnight.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/wakatime-daylight.svg" />
