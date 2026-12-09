@@ -60,5 +60,5 @@ I'm a **Full Stack Engineer at Dev Valley**, building scalable web and mobile ap
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pro/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/pro/footer-light.svg" />
-  <img src="./assets/pro/footer-dark.svg" width="100%" alt="Thanks for stopping by — fueled by coffee, tuned by music, supervised by cats, powered by code" />
+  <img src="./assets/pro/footer-dark.svg" width="100%" alt="Suffered from Hental Mealth — fueled by coffee, tuned by music, supervised by cats, powered by code" />
 </picture>
