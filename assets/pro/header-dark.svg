@@ -48,6 +48,8 @@
     @keyframes hnote { 0% { opacity: 0; transform: translate(0,6px); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(10px,-22px); } }
     .steam { opacity: 0; animation: steam 2.1s ease-out infinite; }
     @keyframes steam { 0% { opacity: 0; transform: translateY(4px); } 40% { opacity: .9; } 100% { opacity: 0; transform: translateY(-10px); } }
+    .spin { animation: spin 1.2s linear infinite; transform-origin: 0 0; }
+    @keyframes spin { to { transform: rotate(360deg); } }
     .pulse { animation: pulse 2.2s ease-in-out infinite; }
     @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
   </style>
@@ -82,6 +84,9 @@
     <rect x="72" y="68" width="232" height="30" rx="15" fill="#2f81f7" fill-opacity=".1" stroke="#2f81f7" stroke-opacity=".35"/>
     <circle class="pulse" cx="92" cy="83" r="4.5" fill="#3fb950"/>
     <text x="106" y="88" font-size="13" font-weight="600" fill="#9ecbff" letter-spacing=".5">Open to collaboration</text>
+    <rect x="316" y="68" width="228" height="30" rx="15" fill="#8b5cf6" fill-opacity=".1" stroke="#8b5cf6" stroke-opacity=".4"/>
+    <g transform="translate(336 83)"><circle r="5" fill="none" stroke="#8b5cf6" stroke-opacity=".25" stroke-width="2"/><path class="spin" d="M0,-5 a5,5 0 0 1 5,5" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round"/></g>
+    <text x="350" y="88" font-size="13" font-weight="600" fill="#c4b5fd" letter-spacing=".5">Building at Aliph Studio</text>
 
     <text x="70" y="168" font-size="60" font-weight="700" fill="#f0f6fc" letter-spacing="-1">Ibraheem Ayub</text>
     <text x="72" y="210" font-size="22" font-weight="600" fill="url(#shimmer)">Full Stack Engineer at Dev Valley</text>
