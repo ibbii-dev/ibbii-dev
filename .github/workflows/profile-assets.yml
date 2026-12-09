@@ -20,6 +20,7 @@ jobs:
         uses: ibbii-dev/profile-cards@v1
         with:
           wakatime_user: b912cf44-c8dd-4833-a3f1-ab3dd9d060f0
+          wakatime_range: last_year
           themes: midnight,daylight
           output_dir: dist
 
