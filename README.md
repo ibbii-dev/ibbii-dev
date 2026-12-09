@@ -27,6 +27,12 @@ I'm a **Full Stack Engineer at Dev Valley**, building scalable web and mobile ap
   <img src="./assets/pro/formula-dark.svg" width="100%" alt="laptop + coffee + music = code" />
 </picture>
 
+## On repeat
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31evvowqikssinm3qf6ejrjy7jva&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31evvowqikssinm3qf6ejrjy7jva&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=true&profanity=false&bar_color=8b5cf6&bar_color_cover=false&mode=dark" width="360" alt="What I'm listening to on Spotify" /></a>
+</p>
+
 ## What I do
 
 <picture>
