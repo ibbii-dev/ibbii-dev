@@ -41,16 +41,6 @@ I'm a **Full Stack Engineer at Dev Valley**, building scalable web and mobile ap
   <img src="./assets/pro/services-dark.svg" width="100%" alt="Full-Stack Development · AI Integration · SEO & Performance" />
 </picture>
 
-## Selected work
-
-Projects I've built, with the team at [Aliph Studio](https://aliph.studio) and for clients:
-
-<p align="center">
-  <a href="https://jewels.lavion.co.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pro/project-lavion-gems-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pro/project-lavion-gems-light.svg" /><img src="./assets/pro/project-lavion-gems-dark.svg" width="32%" alt="Lavion Gems & Jewellers — luxury jewellery store with accounts, wishlist, order tracking and live gold rates (currently in maintenance mode)" /></picture></a>
-  <a href="https://factual-solutions.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pro/project-factual-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pro/project-factual-light.svg" /><img src="./assets/pro/project-factual-dark.svg" width="32%" alt="Factual Solutions — site for a business-excellence and ERP consultancy" /></picture></a>
-  <a href="https://properties.lavion.co.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pro/project-lavion-properties-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pro/project-lavion-properties-light.svg" /><img src="./assets/pro/project-lavion-properties-dark.svg" width="32%" alt="Lavion Luxe Properties — agency site with admin-approved listings and multi-currency pricing (currently in maintenance mode)" /></picture></a>
-</p>
-
 ## Tech stack
 
 <p align="left">
