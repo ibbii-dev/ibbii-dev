@@ -19,6 +19,9 @@ jobs:
       - name: Generate themed contribution heatmap
         run: node scripts/heatmap.mjs ${{ github.repository_owner }} dist
 
+      - name: Generate WakaTime coding-time cards
+        run: node scripts/wakatime.mjs b912cf44-c8dd-4833-a3f1-ab3dd9d060f0 dist
+
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
