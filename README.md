@@ -73,6 +73,12 @@ Case studies from [Aliph Studio](https://aliph.studio/work):
   <img src="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/heatmap-pro-dark.svg" width="100%" alt="Contribution calendar" />
 </picture>
 
+<a href="https://wakatime.com/@b912cf44-c8dd-4833-a3f1-ab3dd9d060f0"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/wakatime-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/wakatime-light.svg" />
+  <img src="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/wakatime-dark.svg" width="100%" alt="Coding time over the last 7 days, tracked with WakaTime" />
+</picture></a>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ibbii-dev&hide_border=true&background=0d1117&ring=2f81f7&fire=8b5cf6&currStreakNum=f0f6fc&sideNums=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=7d8590&stroke=30363d" />
