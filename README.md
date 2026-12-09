@@ -35,6 +35,16 @@ I'm a **Full Stack Engineer at Dev Valley**, building scalable web and mobile ap
   <img src="./assets/pro/services-dark.svg" width="100%" alt="Full-Stack Development · AI Integration · SEO & Performance" />
 </picture>
 
+## Selected work
+
+Case studies from [Aliph Studio](https://aliph.studio/work):
+
+<p align="center">
+  <a href="https://aliph.studio/work/meraki-commerce"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pro/project-meraki-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pro/project-meraki-light.svg" /><img src="./assets/pro/project-meraki-dark.svg" width="32%" alt="Meraki — rebuilt a failing storefront and tripled organic revenue" /></picture></a>
+  <a href="https://aliph.studio/work/qasr-logistics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pro/project-qasr-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pro/project-qasr-light.svg" /><img src="./assets/pro/project-qasr-dark.svg" width="32%" alt="Qasr Logistics — one platform replacing an app, a portal and a spreadsheet" /></picture></a>
+  <a href="https://aliph.studio/work/northline-clinics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pro/project-northline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pro/project-northline-light.svg" /><img src="./assets/pro/project-northline-dark.svg" width="32%" alt="Northline Clinics — local search visibility across eleven clinic locations" /></picture></a>
+</p>
+
 ## Tech stack
 
 <p align="left">
