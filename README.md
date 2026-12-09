@@ -43,9 +43,11 @@ I'm a **Full Stack Engineer at Dev Valley**, building scalable web and mobile ap
 
 ## Tech stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,flutter,dart,firebase,androidstudio,html,css,git,github,vscode&perline=14" alt="JavaScript, React, Node.js, Express, MongoDB, Flutter, Dart, Firebase, Android Studio, HTML, CSS, Git, GitHub, VS Code" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pro/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pro/stack-light.svg" />
+  <img src="./assets/pro/stack-dark.svg" width="100%" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, Supabase, Tailwind, Flutter, Dart, Firebase, Docker, Git, GitHub, VS Code" />
+</picture>
 
 ## Dev wall
 
