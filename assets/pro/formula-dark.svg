@@ -84,7 +84,12 @@
 
   <!-- code -->
   <g transform="translate(930 100)" class="code">
-    <g fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <g fill="none" stroke="url(#accent)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" opacity=".18">
+      <path d="M-40,-30 L-70,0 L-40,30"/>
+      <path d="M40,-30 L70,0 L40,30"/>
+      <path d="M14,-40 L-14,40"/>
+    </g>
+      <g fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
       <path d="M-40,-30 L-70,0 L-40,30"/>
       <path d="M40,-30 L70,0 L40,30"/>
       <path d="M14,-40 L-14,40"/>
