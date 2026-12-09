@@ -57,28 +57,6 @@ I'm a **Full Stack Engineer at Dev Valley**, building scalable web and mobile ap
   <img src="./assets/pro/wall-dark.svg" width="100%" alt="Hello World · coffee(); code(); pet(cat); repeat(); · 1% better every day · Chief Debugging Officer" />
 </picture>
 
-## GitHub activity
-
-<a href="https://wakatime.com/@b912cf44-c8dd-4833-a3f1-ab3dd9d060f0"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/wakatime-midnight.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/wakatime-daylight.svg" />
-  <img src="https://raw.githubusercontent.com/ibbii-dev/ibbii-dev/output/wakatime-midnight.svg" width="100%" alt="Coding time over the last 7 days, tracked with WakaTime" />
-</picture></a>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ibbii-dev&hide_border=true&background=0d1117&ring=2f81f7&fire=8b5cf6&currStreakNum=f0f6fc&sideNums=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=7d8590&stroke=30363d" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ibbii-dev&hide_border=true&background=ffffff&ring=0969da&fire=8b5cf6&currStreakNum=1f2328&sideNums=0969da&currStreakLabel=0969da&sideLabels=1f2328&dates=656d76&stroke=d0d7de" />
-    <img height="165" src="https://streak-stats.demolab.com?user=ibbii-dev&hide_border=true&background=0d1117&ring=2f81f7&fire=8b5cf6&currStreakNum=f0f6fc&sideNums=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=7d8590&stroke=30363d" alt="GitHub streak" />
-  </picture>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ibbii-dev&hide_border=true&bg_color=0d1117&color=c9d1d9&line=2f81f7&point=8b5cf6&area=true&area_color=2f81f7&title_color=58a6ff&custom_title=Daily%20Contributions" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ibbii-dev&hide_border=true&bg_color=ffffff&color=1f2328&line=0969da&point=8b5cf6&area=true&area_color=0969da&title_color=0969da&custom_title=Daily%20Contributions" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ibbii-dev&hide_border=true&bg_color=0d1117&color=c9d1d9&line=2f81f7&point=8b5cf6&area=true&area_color=2f81f7&title_color=58a6ff&custom_title=Daily%20Contributions" alt="Daily contributions graph" />
-</picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pro/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/pro/footer-light.svg" />
