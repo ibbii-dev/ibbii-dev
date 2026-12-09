@@ -16,11 +16,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate themed contribution heatmap
-        run: node scripts/heatmap.mjs ${{ github.repository_owner }} dist
-
-      - name: Generate WakaTime coding-time cards
-        run: node scripts/wakatime.mjs b912cf44-c8dd-4833-a3f1-ab3dd9d060f0 dist
+      - name: Draw profile cards
+        uses: ibbii-dev/profile-cards@v1
+        with:
+          wakatime_user: b912cf44-c8dd-4833-a3f1-ab3dd9d060f0
+          themes: midnight,daylight
+          output_dir: dist
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
