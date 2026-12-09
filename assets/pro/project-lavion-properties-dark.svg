@@ -16,7 +16,8 @@
   <rect x="1" y="1" width="388" height="328" rx="18" fill="url(#card)" stroke="#30363d"/>
   <rect class="trail" x="1" y="1" width="388" height="328" rx="18"/>
   <text x="28" y="44" class="sans" font-size="11" font-weight="700" letter-spacing="2" fill="#c4b5fd">REAL ESTATE · 4 REGIONS</text>
-  <g transform="translate(262 22)"><rect width="100" height="22" rx="11" fill="#8b5cf6" fill-opacity=".14"/><text x="50" y="15.5" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#c4b5fd">COMING SOON</text></g>
+  <g transform="translate(222 22)"><rect width="114" height="22" rx="11" fill="#d29922" fill-opacity=".16"/><circle class="pulse" cx="13" cy="11" r="3.5" fill="#d29922"/><text x="23" y="15.5" class="sans" font-size="11" font-weight="700" fill="#e3b341">MAINTENANCE</text></g>
+  <path d="M344,37 L356,25 M346,25 H356 V35" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="28" y="84" class="sans" font-size="22" font-weight="800" fill="#f0f6fc">Lavion Luxe Properties</text>
   <text x="28" y="112" class="sans" font-size="14" fill="#8b949e">Agency site with admin-approved listings</text>
   <text x="28" y="133" class="sans" font-size="14" fill="#8b949e">and region-first, multi-currency pricing.</text>
