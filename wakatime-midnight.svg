@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#2f81f7"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+    .label { font-size: 12px; font-weight: 700; letter-spacing: 3px; fill: #58a6ff; }
+    .big { font-size: 38px; font-weight: 800; fill: #f0f6fc; }
+    .sub { font-size: 14px; fill: #7d8590; }
+    .lang { font-size: 15px; font-weight: 600; fill: #c9d1d9; }
+    .pct { font-family: 'JetBrains Mono', Consolas, 'SF Mono', Menlo, monospace; font-size: 13px; fill: #7d8590; }
+    .bar { animation: grow 1.2s ease-out both; transform-box: fill-box; transform-origin: left; }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .spin { animation: spin 1.4s linear infinite; transform-origin: 0 0; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+  <rect x=".5" y=".5" width="1199" height="249" rx="18" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0" y="247" width="1200" height="3" fill="url(#accent)" rx="1.5"/>
+  <text x="48" y="58" class="label">CODING TIME · LAST YEAR</text>
+  <text x="48" y="118" class="big">15 hrs 52 mins</text>
+  <text x="48" y="150" class="sub">2 mins daily average</text>
+  <g transform="translate(48 188)">
+    <rect width="150" height="28" rx="14" fill="#58a6ff" fill-opacity=".12"/>
+    <text x="75" y="19" text-anchor="middle" font-size="12" font-weight="600" fill="#58a6ff">powered by WakaTime</text>
+  </g>
+  <rect x="510" y="40" width="1" height="170" fill="#30363d"/>
+
+  <text x="560" y="65" class="lang">TypeScript</text>
+  <rect x="700" y="52" width="360" height="12" rx="6" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.00s" x="700" y="52" width="90" height="12" rx="6" fill="#2f81f7"/>
+  <text x="1170" y="64" class="pct" text-anchor="end">25.0%</text>
+  <text x="560" y="103" class="lang">Markdown</text>
+  <rect x="700" y="90" width="360" height="12" rx="6" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.12s" x="700" y="90" width="63" height="12" rx="6" fill="#8b5cf6"/>
+  <text x="1170" y="102" class="pct" text-anchor="end">17.6%</text>
+  <text x="560" y="141" class="lang">Other</text>
+  <rect x="700" y="128" width="360" height="12" rx="6" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.24s" x="700" y="128" width="58" height="12" rx="6" fill="#3fb950"/>
+  <text x="1170" y="140" class="pct" text-anchor="end">16.1%</text>
+  <text x="560" y="179" class="lang">JavaScript</text>
+  <rect x="700" y="166" width="360" height="12" rx="6" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.36s" x="700" y="166" width="54" height="12" rx="6" fill="#54c5f8"/>
+  <text x="1170" y="178" class="pct" text-anchor="end">15.0%</text>
+  <text x="560" y="217" class="lang">Python</text>
+  <rect x="700" y="204" width="360" height="12" rx="6" fill="#161b22"/>
+  <rect class="bar" style="animation-delay:0.48s" x="700" y="204" width="37" height="12" rx="6" fill="#f778ba"/>
+  <text x="1170" y="216" class="pct" text-anchor="end">10.2%</text>
+</svg>
